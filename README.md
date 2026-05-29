@@ -266,8 +266,6 @@ chmod +x install_lamp_frontend.sh
 
 ### Paso 6️⃣: Despliegue de WordPress en Frontend
 
-![Paso 6](fotos/6.png)
-
 **Dentro de la instancia frontend**, se ejecuta:
 
 **Archivo**: `scripts/deploy_frontend.sh`
@@ -351,7 +349,7 @@ chmod +x deploy_frontend.sh
 
 ### Paso 7️⃣: Creación del Dominio Dinámico (No-IP)
 
-![Paso 7](fotos/7.png)
+![Paso 6](fotos/6.png)
 
 Como las instancias EC2 no tienen IPs públicas fijas, se utiliza un **servicio de DNS dinámico**:
 
@@ -376,7 +374,8 @@ Como las instancias EC2 no tienen IPs públicas fijas, se utiliza un **servicio 
 
 ### Paso 8️⃣: Montaje e Instalación de Let's Encrypt
 
-![Paso 8](fotos/8.png)
+![Paso 7](fotos/7.png)
+
 
 **Dentro de la instancia frontend**, se ejecuta:
 
@@ -432,7 +431,7 @@ chmod +x setup_letsencrypt_https.sh
 
 ### Paso 9️⃣: Página Web - Comprobación de Funcionamiento
 
-![Paso 9](fotos/9.png)
+![Paso 8](fotos/8.png)
 
 Una vez completados todos los pasos anteriores:
 
